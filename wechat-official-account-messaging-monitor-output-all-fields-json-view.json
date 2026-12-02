@@ -1,0 +1,1387 @@
+[
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MjM5Njk3NTk0MQ%3D%3D&mid=2649803080&idx=1&sn=17aa9f141f7447325fdd391b0dfe7c1f",
+    "publisherName": "DBC德本咨询",
+    "publisherAccountId": "gh_0245a26ebe0a",
+    "publisherIdentityStatus": "source_account_id",
+    "identityAmbiguous": false,
+    "articleTitle": "2026十佳办公Agent/桌面智能体企业前景",
+    "publishedAt": "2026-11-29T02:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": true,
+    "themeTags": [
+      "new_product",
+      "feature_or_capability",
+      "pricing_or_offer"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleBody",
+        "text": "金融监管总局随后发布了银行业保险业AI安全开发应用的专项指导意见。",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "第一阶段已经结束：竞争单位从“功能”变成了“体系” 2026年上半年之前，办公Agent的竞争单位是功能：谁能生成PPT、谁能处理表格、谁的响应更快。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "这组数据的真正信息量不在“谁大谁小”，而在于它揭示了这个赛道下一阶段的核心矛盾：规模可以靠免费和积分换来，但留存只能靠“Agent真的替组织完成了工作”来换。",
+        "tag": "pricing_or_offer",
+        "ruleId": "zh_price_offer_v1"
+      }
+    ],
+    "evidenceGranularity": "article_body",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 1
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzI3ODA3NzUyMg%3D%3D&mid=2650775768&idx=1&sn=09a267c1b672ed47785aa02422a0d1d1",
+    "publisherName": "环太平洋Group",
+    "publisherAccountId": "gh_08fe5feb046a",
+    "publisherIdentityStatus": "source_account_id",
+    "identityAmbiguous": false,
+    "articleTitle": "模型没有拖后腿：卡住企业 AI Agent 的是这三件事",
+    "publishedAt": "2026-12-02T11:36:44.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": true,
+    "themeTags": [
+      "new_product",
+      "feature_or_capability",
+      "customer_segment"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleBody",
+        "text": "这不是一次单点产品发布：放在AI Agent从概念验证走向生产部署的节点上看，它更像一次面向\"为什么上了AI没效果\"的系统性回应。",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "2026年11月12日，亚马逊云科技（AWS）宣布在华升级技术能力、安全能力和本地化支持三大能力。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "02 数据 AWS提出\"面向AI的数据基础\"，把数据层、语义层与上下文层结合，让Agent不只取到数据，还能理解数据背后的业务含义。",
+        "tag": "customer_segment",
+        "ruleId": "zh_segment_v1"
+      }
+    ],
+    "evidenceGranularity": "article_body",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 2
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzI1Nzk2MDQzOA%3D%3D&mid=2247557481&idx=1&sn=bc17f07adb55f520a5b3612ceb948bd1",
+    "publisherName": "贵州省大数据发展管理局",
+    "publisherAccountId": "gh_769458e32761",
+    "publisherIdentityStatus": "source_account_id",
+    "identityAmbiguous": false,
+    "articleTitle": "AI赋能 | “硅基同事”上岗了——AI智能体密集落地应用赋能千行百业",
+    "publishedAt": "2026-12-02T09:13:03.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": true,
+    "themeTags": [
+      "new_product",
+      "pricing_or_offer",
+      "customer_segment"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleBody",
+        "text": "11月23日，贵州一枝梅信息科技有限公司，一位工作人员在屏幕上敲下“春季新品推广”六个字，按下回车键。",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "模数工场企业入驻租金低至每平方米每月18元，购买贵州智算服务按金额30%给予激励；",
+        "tag": "pricing_or_offer",
+        "ruleId": "zh_price_offer_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "贵安壹号词元工厂一期日均词元产能突破3000亿，可稳定满足超1000家中小企业的AI业务需求……在贵州，算力不再是机架上的瓦特，它被加工成中小企业付得起费用的词元，被封装成政务窗口里的一次“办成了”",
+        "tag": "customer_segment",
+        "ruleId": "zh_segment_v1"
+      }
+    ],
+    "evidenceGranularity": "article_body",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 3
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA4Njc4MzUzOA%3D%3D&mid=2651572382&idx=1&sn=d4d9f99f1fb209c8c5c8bb4cd39c1184",
+    "publisherName": "雷蒙说",
+    "publisherAccountId": "gh_5b2d3d4c12af",
+    "publisherIdentityStatus": "source_account_id",
+    "identityAmbiguous": false,
+    "articleTitle": "企业上下文，下一个焦灼战场",
+    "publishedAt": "2026-12-02T09:46:41.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": true,
+    "themeTags": [
+      "new_product",
+      "feature_or_capability",
+      "pricing_or_offer"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleBody",
+        "text": "昨天，亚马逊把企业级AI上下文产品「AWS Context」做成了可商用的托管服务正式发布。",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "初看时，这也不过是云厂商又多了一项企业功能。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "企业上下文已经成为智能体进企业的控制层：谁定义共享的业务真相，谁就更靠近企业应用的定价权。",
+        "tag": "pricing_or_offer",
+        "ruleId": "zh_price_offer_v1"
+      }
+    ],
+    "evidenceGranularity": "article_body",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 4
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzk0MTg3MzI5OA%3D%3D&mid=2247484565&idx=1&sn=2e96b4122b9a4a4e961e553addcc4734",
+    "publisherName": "华清智言",
+    "publisherAccountId": "gh_0404cda792f5",
+    "publisherIdentityStatus": "source_account_id",
+    "identityAmbiguous": false,
+    "articleTitle": "企业 Agent 落地为何失败率超九成？华清 Agent Factory 的全流程解法",
+    "publishedAt": "2026-12-02T10:53:28.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": true,
+    "themeTags": [
+      "new_product",
+      "feature_or_capability",
+      "availability_or_region"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleBody",
+        "text": "01 Gartner：50% 的项目，失败在立项时已经注定 Gartner发布的分析报告《为什么 50% 的生成式 AI 项目会失败——以及如何反败为胜》（Why 50% of GenAI Proj",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "五是变革管理不到位：对于接入的Agent，员工感受到“被威胁”而非“被赋能”，即使Agent能力出色，但员工不愿意用起来，也就形同虚设。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "2026年，是智能体爆发的一年：全球AI Agent市场规模达到76亿美元，年增速49.6%，国内智能体平台Workbuddy、千问办公、豆包工作月访问量均",
+        "tag": "availability_or_region",
+        "ruleId": "zh_availability_v1"
+      }
+    ],
+    "evidenceGranularity": "article_body",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 5
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA4ODUxMDE5OQ%3D%3D&mid=2247503462&idx=1&sn=0ad11e50e867a22cb385a3b6bbf51951",
+    "publisherName": "SUSE 开源先锋",
+    "publisherAccountId": "gh_a9fcd8991cbd",
+    "publisherIdentityStatus": "source_account_id",
+    "identityAmbiguous": false,
+    "articleTitle": "资料下载｜企业级AI智能体落地指南",
+    "publishedAt": "2026-12-01T02:52:16.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": true,
+    "themeTags": [
+      "partnership",
+      "availability_or_region"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleBody",
+        "text": "SUSE 专注于企业级 Linux、企业级容器管理、边缘计算和企业级 AI 基础架构解决方案，通过与合作伙伴和社区合作，帮助客户随时随地在任意场景（无论是在数据中心、云端还是边缘环境）进行创新。",
+        "tag": "partnership",
+        "ruleId": "zh_partnership_v1"
+      },
+      {
+        "sourceField": "articleBody",
+        "text": "我们 销售咨询热线 400 1153 666 加 SUSE 小助手 获取更多技术支持 About SUSE SUSE 是全球领先的企业级开源解决方案领导者，有 60% 以上的财富 500 强企业都依靠 SUSE 为其关键任务的工作负载赋能。",
+        "tag": "availability_or_region",
+        "ruleId": "zh_availability_v1"
+      }
+    ],
+    "evidenceGranularity": "article_body",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 6
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzg5Mzg1MzU5Mg%3D%3D&mid=2247484660&idx=1&sn=fa8ae4624e6b32a63b93d95322ca6d24",
+    "publisherName": "软件小技",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业级智能体技术栈，我为什么依然选择Java",
+    "publishedAt": "2026-12-02T10:38:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "4. 团队能力和系统集成的影响已被 AI 抹平高代码智能体开发量放大后，仍需要存量Java工程师开发维护，大规模培养 Python研发",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 7
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzIwODU0MTA4OA%3D%3D&mid=2247561604&idx=1&sn=d1ac76b6de30c05e099c51da4c96651e",
+    "publisherName": "陈博观察",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "中国企业级智能体发展研究报告（2026）",
+    "publishedAt": "2026-11-17T13:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 8
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA4NzM3MTI1MQ%3D%3D&mid=2247598568&idx=1&sn=85ef8c642ffd117106ebefec0d6fa917",
+    "publisherName": "爱分析ifenxi",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "2026 爱分析·智能体平台市场分析及代表厂商评估：迈富时",
+    "publishedAt": "2026-12-02T04:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "new_product",
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "平台层包括2026年全新升级的企业级智能体中台（AI-Agentforce）、企业级知识中台（KnowForce）和MAS多智能体协同平台。",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "searchSnippet",
+        "text": "平台层包括2026年全新升级的企业级智能体中台（AI-Agentforce）、企业级知识中台（KnowForce）和MAS多智能体协同平台。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 9
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU2NjM1MzIwNg%3D%3D&mid=2247497531&idx=1&sn=2311be7836797b786ab8d58cd0e4ccb3",
+    "publisherName": "数研信产",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "【数研观点】智能体规模化治理的制度供给与落地应答",
+    "publishedAt": "2026-12-02T09:02:59.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 10
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MjM5NzIxMDk3MA%3D%3D&mid=2651305382&idx=5&sn=e041b9fdfaa4e57a84b831268c8097af",
+    "publisherName": "大略信息科技",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "让组织AI落地：致远互联入选全球企业级AI Agent优秀厂商图谱",
+    "publishedAt": "2026-11-30T06:24:14.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability",
+      "availability_or_region"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "两大板块一纵一横：一条指向行业纵深，一条覆盖通用办公场景，分别对应着致远互联深耕多年的两大能力方向。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      },
+      {
+        "sourceField": "articleTitle",
+        "text": "让组织AI落地：致远互联入选全球企业级AI Agent优秀厂商图谱",
+        "tag": "availability_or_region",
+        "ruleId": "zh_availability_v1"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 11
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU1OTkwNzk4NQ%3D%3D&mid=2247507854&idx=1&sn=0fa5cb05a2fa037913a2e993e38f02c3",
+    "publisherName": "AI制造新观察",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "中国企业级AI Agent发展洞察报告（2026）",
+    "publishedAt": "2026-11-29T01:30:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 12
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA4NjI2MTkxMw%3D%3D&mid=2649550733&idx=1&sn=aefd3de26dc86059a1de68b56f2465b9",
+    "publisherName": "AI人工智能D1net",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "月活10万员工！保险巨头安联落地企业AI工作空间的实战经验",
+    "publishedAt": "2026-12-02T07:21:12.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "今年9月，微软为Copilot增加了智能体能力，与此同时，AWS本周对Quick进行了升级，新增Quick Docs、Quick Sheets和Quick Slide",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 13
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzI2MTIxMjU5NA%3D%3D&mid=2247496844&idx=1&sn=c2d10affee6b940dff36c50c635f283d",
+    "publisherName": "蓝鹰lab",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "优秀获奖作品赏析|2026一带一路暨金砖大赛企业AI智能体开发与应用赛项",
+    "publishedAt": "2026-12-02T10:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "customer_segment"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "“智碳算子”是面向双碳场景的企业级智能体，旨在借助人工智能破解传统碳核算专业门槛高、核查成本高、政策更新快、口径易出错等难题。",
+        "tag": "customer_segment",
+        "ruleId": "zh_segment_v1"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 14
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MzU0NjMwNQ%3D%3D&mid=2650869512&idx=1&sn=71fd924f53626d4502cd2bc38c5a7eb1",
+    "publisherName": "中国信通院CAICT",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "中国信通院人工智能所联合发布《企业级智能体技术与应用研究报告（2026年）》",
+    "publishedAt": "2026-06-25T03:41:01.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "new_product",
+      "partnership"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleTitle",
+        "text": "中国信通院人工智能所联合发布《企业级智能体技术与应用研究报告（2026年）》",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "articleTitle",
+        "text": "中国信通院人工智能所联合发布《企业级智能体技术与应用研究报告（2026年）》",
+        "tag": "partnership",
+        "ruleId": "zh_partnership_v1"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 15
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA4ODU0ODQ1NQ%3D%3D&mid=2247492229&idx=1&sn=5932e0ed6af1a9abda45b10f9772c071",
+    "publisherName": "深演智能",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "深演智能凭借企业级AI智能体产品荣登 2026 年度数字企业卓越服务商 TOP 10",
+    "publishedAt": "2026-11-27T09:59:50.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 16
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzIwODU0MTA4OA%3D%3D&mid=2247561605&idx=1&sn=0168d5b2da4ab13b17c7da65f10b2e45",
+    "publisherName": "陈博观察",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "中国企业级AI Agent发展洞察报告（2026）",
+    "publishedAt": "2026-11-18T13:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 17
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzg5MDA2ODk3OQ%3D%3D&mid=2247490755&idx=1&sn=382ed6f471a433a1385696bcaa8bfd61",
+    "publisherName": "迈思诚数字服务",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业级AI智能体落地｜迈思诚AI Agent Report演示实录",
+    "publishedAt": "2026-11-26T09:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "new_product",
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "针对这一行业痛点，迈思诚推出AI Agent Report智能报表产品，依托企业级AI智能体能力，以自然语言交互完成自动查数、智能绘图、报告生成，兼",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      },
+      {
+        "sourceField": "searchSnippet",
+        "text": "针对这一行业痛点，迈思诚推出AI Agent Report智能报表产品，依托企业级AI智能体能力，以自然语言交互完成自动查数、智能绘图、报告生成，兼顾多源数据融合、细粒度权限管控、连续追问分析与全流程审计追溯，打通业",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 18
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzkxMjI2NDc3MQ%3D%3D&mid=2247782423&idx=3&sn=13a3d60a5656f46fca08fc6d2d25503a",
+    "publisherName": "AI行业星球",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "2026年中国企业级Agent智能体解决方案市场报告",
+    "publishedAt": "2026-11-19T05:48:37.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 19
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA5MzA5ODI2OQ%3D%3D&mid=2455509182&idx=1&sn=88ca19fb9828a2ec995a8c0d511f69c0",
+    "publisherName": "软件工程师罗小东",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "我对 企业级 AI 智能体解决方案设计",
+    "publishedAt": "2026-11-09T04:58:28.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 20
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzY4MjQ0MDY4OA%3D%3D&mid=2247483856&idx=1&sn=e2ffdc80ca24117f571cdeb9a40311f5",
+    "publisherName": "波罗技术纪",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "从画布编排到数字员工：企业级 AI 智能体的形态演进与选型指南",
+    "publishedAt": "2026-11-23T14:55:08.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 21
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzg3MzU4NzMzNw%3D%3D&mid=2247524962&idx=2&sn=134bd057e94d2bdefd0d682cf3e9e892",
+    "publisherName": "钛客科技",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "中国企业级AIAgent 发展洞察报告（2026）",
+    "publishedAt": "2026-10-27T14:26:51.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 22
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzUzNzYxNjAzMg%3D%3D&mid=2247587407&idx=1&sn=943f3e5f2e1cf3f1cb1e97166a319018",
+    "publisherName": "阿里云云原生",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "从个人生产力到企业生产力，阿里云发布企业级 Agent 平台 AgentCore",
+    "publishedAt": "2026-09-23T01:32:22.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "new_product"
+    ],
+    "evidence": [
+      {
+        "sourceField": "articleTitle",
+        "text": "从个人生产力到企业生产力，阿里云发布企业级 Agent 平台 AgentCore",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 23
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzkwNzE5NDM5Nw%3D%3D&mid=2247541759&idx=1&sn=452d2d571938ceb53a776760924fced1",
+    "publisherName": "BAT大数据架构",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "如何构建企业级数据智能体——Data Agent",
+    "publishedAt": "2026-11-20T00:10:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 24
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzkwNjMzNzUwMg%3D%3D&mid=2247489086&idx=1&sn=4803315e33b598c0b7851a70ceeadaf6",
+    "publisherName": "未来产业研究中心",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "《未来产业研究》| 企业级智能体发展研究",
+    "publishedAt": "2026-10-20T05:01:05.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 25
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzk3NTU0Mzk2NA%3D%3D&mid=2247534811&idx=1&sn=4236ae7df84e7e9545f0c6c3867d1c39",
+    "publisherName": "赛迪智库",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "《未来产业研究》| 总第 18 期 企业级智能体发展研究",
+    "publishedAt": "2026-10-20T01:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 26
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzY5NzQzNDQxNA%3D%3D&mid=2247483676&idx=1&sn=c4fad0eb9503ce1ddcb91c454e3f6ede",
+    "publisherName": "AI随笔感悟",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "为什么需要企业级Agent",
+    "publishedAt": "2026-11-07T14:06:51.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "企业级Agent拥有业务编排与多智能体协同能力。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 27
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzg2NjA2MDAyOA%3D%3D&mid=2247487214&idx=1&sn=d818f04960adf0e07c53a8725636466d",
+    "publisherName": "TouchAI",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业智能体 AI 平台架构：2026 完整指南",
+    "publishedAt": "2026-11-18T03:50:12.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 28
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzkzNTMzNDYwOA%3D%3D&mid=2247484244&idx=1&sn=640c2f84eab329cc8f8dab825084e061",
+    "publisherName": "产业数智化洞见",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "产业出海，如何用好 AI 智能体平台？",
+    "publishedAt": "2026-11-30T14:30:12.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 29
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzI1NDE1MDUwOQ%3D%3D&mid=2650803926&idx=1&sn=61e450741667291d00758139f1b54cf3",
+    "publisherName": "文因互联",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业AI细分场景落地案例｜从智能体到企业级 AI 平台：从业务价值出发，把组织协同起来",
+    "publishedAt": "2026-11-27T04:00:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 30
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzUyNjk4NjM1MA%3D%3D&mid=2247732033&idx=1&sn=66de0212c8358b4eb0034bef8a45a450",
+    "publisherName": "华为计算",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "华为企业级Agent使能套件，加速企业智能体规模化落地",
+    "publishedAt": "2026-11-26T13:06:44.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "完善安全体系，让 AI 智能体从 “能演示” 走向 “能干活、可推广、可复制”，真正把企业本地大模型能力转化为稳定的业务价值。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 31
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzU4MTE1Njg3MQ%3D%3D&mid=2247483694&idx=1&sn=1aeb27effbb52886634d429e057ab0c3",
+    "publisherName": "AI千闻",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "2026 年 Top 10 AI 智能体使用现状与应用场景全景",
+    "publishedAt": "2026-11-19T09:16:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 32
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzkxNzE5NzAwNA%3D%3D&mid=2247506517&idx=1&sn=6291349094319aa95db0096c81bbb562",
+    "publisherName": "第一新声",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "让企业拥有自己的AI：一套为 FDE 而生的开放交付Harness",
+    "publishedAt": "2026-11-20T05:07:48.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 33
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MjA5NTMyOTMwMQ%3D%3D&mid=2652327447&idx=1&sn=dc75af174c6f95177173de2cfb8b40bd",
+    "publisherName": "中国经营报",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业AI下一站：巨头押注智能体工厂",
+    "publishedAt": "2026-09-08T05:03:28.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "其能力不止于智能体生产，还包含测试、部署、调度、运维、治理在内的全生命周期管理。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 34
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA%3D%3D&mid=2247558948&idx=1&sn=91740771339567d7bbf31aa9b697a2c8",
+    "publisherName": "千问AI平台",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业级 Agent 多智能体架构与选型指南 -- 来自1000+行业应用实践积累",
+    "publishedAt": "2026-03-20T00:30:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "unclassified"
+    ],
+    "evidence": [],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 35
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MzA3NzE0MzU1NA%3D%3D&mid=2247592145&idx=1&sn=16702e11620857c3d76c87a3972f3692",
+    "publisherName": "制造逻辑",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "2026中国通用智能体企业级落地与优秀实践",
+    "publishedAt": "2026-11-20T07:30:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "报告预判，未来趋势将聚焦企业上下文基础设施建设、FDE深度交付模式、Skill专业化矩阵扩展以及可信安全治理升级为组织级基础设施四个方向。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 36
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=Mzg3ODU2MTg2MQ%3D%3D&mid=2247546466&idx=1&sn=3e26cc5d6d6a65dc78f25d43b264db84",
+    "publisherName": "企业信息化规划",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业级AI Agent（智能体）价值及应用",
+    "publishedAt": "2026-09-30T12:06:00.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "new_product"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "企业级AI Agent（智能体）作为新一代人工智能技术，正深刻改变企业运营模式，其价值及应用主要体现在以下方面：核心价值降本增效：自动化重复性、高耗时任务（如数据",
+        "tag": "new_product",
+        "ruleId": "zh_product_launch_v1"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 37
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  },
+  {
+    "recordType": "article_messaging_observation",
+    "articleUrl": "https://mp.weixin.qq.com/s?__biz=MjM5OTEzMzQwMA%3D%3D&mid=2651668938&idx=1&sn=6b943cab38e05afa7358889944077035",
+    "publisherName": "ThinkPHP",
+    "publisherAccountId": null,
+    "publisherIdentityStatus": "source_display_only",
+    "identityAmbiguous": false,
+    "articleTitle": "企业级 AI 智能体平台选型参考",
+    "publishedAt": "2026-11-20T06:26:46.000Z",
+    "retrievedAt": "2026-12-02T11:55:34.784Z",
+    "sourceProvider": "TikHub",
+    "sourceSurface": "wechat_official_account_article",
+    "detailFetched": false,
+    "themeTags": [
+      "feature_or_capability"
+    ],
+    "evidence": [
+      {
+        "sourceField": "searchSnippet",
+        "text": "从架构、能力、成本、场景四个角度拆开来看。",
+        "tag": "feature_or_capability",
+        "ruleId": "zh_capability_v2"
+      }
+    ],
+    "evidenceGranularity": "search_result",
+    "themeRuleset": "themes-zh-en-v2",
+    "matchedKeywords": [
+      "企业级 AI 智能体"
+    ],
+    "sourceQueries": [
+      {
+        "keyword": "企业级 AI 智能体",
+        "observationOrder": 38
+      }
+    ],
+    "sourceCompleteness": "sampled_search_only"
+  }
+]
